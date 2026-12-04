@@ -1,7 +1,9 @@
 # Daværende kodeløsning
+
 111026_ET_Akvarie_Case2_1Semester_Eylem_E_Teke
 
 # Nuværende kodeløsning
+
 1. Semester eksamenscase - Akvariecase Storcenter Nord
 
 Afleveringsfrist: 9. december 2026 kl. 11:59
