@@ -1,76 +1,91 @@
-# 111026_ET_Akvarie_Case2_1Semester_Eylem_E_Teke
-Case 2 - Akvarie, 1 semester
+# Daværende kodeløsning
+111026_ET_Akvarie_Case2_1Semester_Eylem_E_Teke
 
-Fif til mig selv
-Oprydning af kode med ingen gaps: ^\s*$\n + .* + replace-none = fjerne tomme felter 
+# Nuværende kodeløsning
+1. Semester eksamenscase - Akvariecase Storcenter Nord
 
+Afleveringsfrist: 9. december 2026 kl. 11:59
+Uploades til WiseFLOW
 
-
-
-
-
-
-
-
----OM MIT PROJEKT---
-
----Tekst til Readme Genereret med Copilot ud fra projektets indhold og mening med dette projekt---
-
-Storcenter Nord Akvarie
-
-Om projektet
-Storcenter Nord Akvarie er et interaktivt webbaseret prototypeprojekt udviklet som en del af 1. semester.
-
-Løsningen er målrettet børn i alderen 5-7 år og tager udgangspunkt i observationer, personaudvikling, objekt- og attributkortlægning samt Storcenter Nords visuelle identitet og tone of voice.
-
-Projektet giver brugeren mulighed for at udforske et virtuelt akvarium gennem animationer, interaktion og børnevenlig formidling af information om fisk.
-
-
-
----Funktioner---
-Interaktivt akvariemiljø
-Animerede SVG-fisk
-Popup med fiskens attributter
-Børnevenlig tone of voice
-Baggrundslyd fra akvariemiljø
-Responsive elementer
-Favicon inspireret af Storcenter Nords visuelle identitet
-
-
-
----Teknologier---
-HTML5
-CSS3
-JavaScript
-Figma
-GitHub Pages
-
-
-
----Live prototype i Github Pages:---
-https://eylemeet.github.io/111026_ET_Akvarie_Case2_1Semester_Eylem_E_Teke/
-
-
-
----Designproces---
-Projektet er udviklet gennem:
-Observationer i Storcenter Nord
-Personas og brugerbehov
-Objekt- og attributkortlægning
-Håndskitser
-Figma-prototyper
-Implementering i HTML, CSS og JavaScript
-
-
-
----NB---
-Refleksion
-Grundet projektets omfang blev attributter implementeret på fisken Kara som en prototype på, hvordan løsningen kan udvides til de øvrige fisk i akvariet.
-
-
----Udviklet af---
+Projektet laves af
 Eylem Ezgi Teke
+Multimediedesign studerende på 1. semester 2026
 
-Projektet er udviklet som en del af 1. semester.
+## Formål med eksamen
+
+Eksamen markerer afslutningen på mit første semester på Multimediedesigner-uddannelsen.
+
+Her skal jeg kunne vise, hvordan jeg har arbejdet med de faglige kompetencer gennem hele semsteret - fra UX/UI-design og UX & Konstruktion.
+
+Formålet med eksamen er, at vise at jeg kan arbejde professionelt med hele processen - fra idé og design til udvikling og reflektion.
+
+## Projektets indhold og visning af
+
+- Valg af én case ud af tre
+- Forbedre projektet, så det viser en udvikling fra første til anden version, det gør man ved at forbedre UX/UI-design og kode
+- Hvordan jeg viser min udvikling
+- Hvordan jeg tænker som designer og udvikler
+- Hvordan jeg træffer beslutninger
+- Hvordan jeg ka argumentere for mine valg
+- Visning af færdig produktløsning i Figma og kodeløsning samt en rapport/Essay
+
+## Kort om projektet for daværende akvariecase
+
+Akvarieprojektet handlede om Storcenter Nord, som har et stort akvarium i kælderen, som primært henvender sig til børn og børnefamilier.
+Ved siden af akvariet er der en touchskærm/display, der viser fiskearterne som også er i det fysiske akvarium. Touchskærmen indeholder en informativ beskrivelse af fiskene med billede og video samt en guide.
+
+## Målgruppe
+
+Min målgruppe for projektet er børn i alderen 5-7 år.
+
+## Min kodeløsning
+
+- Klik på en fisk (objektet), et fiskekort dukker op i et overlay/popup med en informativ lærig beskrivelse af fiskearten (attributter)
+- "Start og Stopknap" af fiskeanimationer
+- "Lyd og lydløs" lydknapper for baggrundlyd
+- Responsivt layout
+
+## Fisk og attributter OA
+
+Projektets Objekt er Fisk:
+
+- id="gul-kirurg-01" - Gul kirurg
+- id="antias-02" - Antias
+- id="palet-kirurg-03" - Palet kirurg
+- id="pincetfisk-04" - 04 Pincetfisk
+- id="chromis-05" - Chromis
+
+Projektets Attributter er:
+
+- Navn,
+- Billede,
+- Beskrivelse (længde, føde, levested),
+- Verdenskort.
+
+## Visuel identitet
+
+Den visuelle løsning til akvarieprojektet tager udgangspunkt i Storcenter Nords
+
+- Style tile: logo, farver, typografi, begivenheder
+- Tone of Voice: familievenligt, legende og nysgerrigt, interaktivt og kvalitative
+- Observationsdata store og farverige fisk, klikbar skærm med forskellige interaktioner.
+
+## Tekniske løsninger
+
+- HTML 5 struktur og opbygning af akvariet med semantiske elementer (main)
+- CSS, placeret i ekstern fil til layout, styling og responsive designløsninger med animationer af fisk
+- JavaScript til interaktive funktioner som fiskekort, lydstyring samt start og stopknapper af fiskeanimationer
+- Figma er anvendt til design af brugergrænseflade, illustrationer og prototyper
+- Figma motion er anvendt til udvikling og test af animation
+- SVG-grafik til skalerbare illustrationer af fisk, baggrunde, kort og ikoner
+- Pixabay: https://pixabay.com/sound-effects/film-special-effects-indoor-nice-fish-tank-ambiance-75601/ som kilde til baggrundlyd
+- https://mapsvg.com/maps/world/ som kilde til verdenskort i SVG
+- Git/Github til versionsstyring/commits af projektet
+
+## Live prototype i github Pages
+
+mangler
+
+## AI
 
 Under udviklingsprocessen er Microsoft Copilot anvendt som sparringspartner til idéudvikling, fejlsøgning og kodeforståelse. Den endelige løsning, designbeslutningerne og implementeringen er udført af Eylem Ezgi Teke.
