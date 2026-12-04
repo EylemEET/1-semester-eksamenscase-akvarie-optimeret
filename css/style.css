@@ -149,7 +149,7 @@ button:hover {
     font-size: 1rem;
     background-color: var(--knaekket-hvid);
     width: 416px;
-    min-height: 700px;
+    min-height: 60px;
     padding: 16px;
     border: 8px solid var(--daempet-cyan);
     z-index: 2;
