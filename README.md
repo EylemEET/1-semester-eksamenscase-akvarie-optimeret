@@ -86,7 +86,7 @@ Den visuelle løsning til akvarieprojektet tager udgangspunkt i Storcenter Nords
 
 ## Live prototype i github Pages
 
-mangler
+- https://eylemeet.github.io/1-semester-eksamenscase-akvarie-optimeret/
 
 ## AI
 
