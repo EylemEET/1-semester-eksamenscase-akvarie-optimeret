@@ -3,140 +3,134 @@
 **/
 /* farvepalette */
 :root {
-    --lyseblaa:             #c2def2;
-    --daempet_blaa_groen:   #409cb9;
-    --red:                  #ff0000;
-    --sort_mat:             #282828;
-    --knækket_hvid:         #f5f5f5;
-    --daempet_gul:          #f5e6b3;
+    --pang: #f200ffc5;
+    --knaekket-hvid: #f0f6f7;
+    --daempet-cyan: #3d98b4;
+    --pastel-cyan: #c6ecf3;
+    --knaekket-sort: #1a1a1a;
+    --graabrun: #8d8d8d;
+    --moerk-sennepsgul: #af8700;
 }
+
 /* CSS-animation af Jitter-kassen */
 /* Baggrundbillede oprettet ud fra vektor i Figma*/
 html,
 body {
-    margin: 0px;
-    height: 100vh;
-    background-image: url("../billeder/baggrund/akvarie_bg20.svg");
-    background-size: 100% 120%;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-color: var(--sort_mat);
-    overflow: hidden; /*skjuler alt der går udenfor skærmen*/
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
 }
-/*Copilot og tidlig opgave*/
-.fisk_antias {
-    width: 110px;
+
+/* Optimeret Fiskeanimationer */
+.gul-kirurg-fisk-01 {
+    width: 170px;
+    position: absolute;
+    top: 40%;
+    left: 0x;
+    animation: svoem_venstre 40s linear infinite;
+}
+
+.antias-fisk-02 {
+    width: 160px;
     position: absolute;
     top: 70%;
     left: 0px;
     animation: svoem_venstre 30s linear infinite;
 }
-.fisk_fie {
-    width: 110px;
+
+.palet-kirurg-fisk-03 {
+    width: 280px;
     position: absolute;
-    top: 75%;
-    left: 0px;
+    top: 20%;
+    left: 0;
     animation: svoem_hoejre 35s linear infinite;
 }
-.fisk_frode {
-    width: 180px;
+
+.pincetfisk-fisk-04 {
+    width: 280px;
     position: absolute;
-    top: 60%;
+    top: 50%;
     left: 0;
-    animation: svoem_hoejre 30s linear infinite;
+    animation: svoem_hoejre 40s linear infinite;
 }
-.fisk_kara {
-    width: 350px;
+
+.chromis-fisk-05 {
+    width: 210px;
     position: absolute;
-    top: 40%;
+    top: 76%;
     left: 0;
-    animation: svoem_hoejre 20s linear infinite;
+    animation:
+        svoem_hoejre 30s linear infinite;
 }
-.fisk_kirurg {
-    width: 100px;
-    position: absolute;
-    top: 20%;
-    left: 30;
-    animation: 
-    svoem_venstre 40s linear infinite;
-}
-.fisk_raevefjaes {
-    width: 150px;
-    position: absolute;
-    top: 20%;
-    left: 0px;
-    animation: svoem_hoejre 30s linear infinite;
-}
-.fisk_karl{
-    width: 150px;
-    position: absolute;
-    top: 75%;
-    left: 0px;
-    animation: svoem_venstre 60s linear infinite;
-    z-index: 1;
-}
-.fisk_bob{
-    width: 80px;
-    position: absolute;
-    top: 40%;
-    right: 80px;
-}
-.fisk_ari{
-    width: 80px;
-    position: absolute;
-    top: 15%;
-    left: 0px;
-    animation: svoem_venstre 35s linear infinite;
-}
+
 /*mekanismen der får fiske til at svømme hen over skærmen
 from: betyder at fisken starter x-vw view-port til venstre, så den starter udenfor skærmen
 to: betyder at fisken starter x-vw view-port til højre , så den svømmer helt ud af sækrmen på højre side
 vw= view-prt-width (bredde) 1vw=1% af skærmens bredde
 */
 @keyframes svoem_hoejre {
-    from {transform: translateX(-10vw);
+    from {
+        transform: translateX(-10vw);
     }
-    to {transform: translateX(1800px);
+
+    to {
+        transform: translateX(1800px);
     }
 }
+
 @keyframes svoem_venstre {
-    from {transform: translateX(100vw);
+    from {
+        transform: translateX(100vw);
     }
-    to {transform: translateX(-0vw);
+
+    to {
+        transform: translateX(-10vw);
     }
 }
-/* Knappe funktioner */
+
+/* Knappe funktioner til start-lydløs-stop */
 button {
-    padding: 5px 20px;
-    font-size: 1.25rem;
-    background: transparent;
-    border: 2px solid var(--daempet_blaa_groen);
-    border-radius: 10px;
-    color: var(--knækket_hvid);
+    font-family: 'commissioner', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding: 8px 16px;
+    background: var(--pastel-cyan);
+    border: 4px solid var(--daempet-cyan);
+    border-radius: 8px;
+    color: var(--knaekket-sort);
     cursor: pointer;
     backdrop-filter: blur(1px);
+
 }
+
 button:hover {
-    transform: translateY(-1px); /*flytter elementet 1 pixel op ad vertikalt i forhold til dens absolute placering på skærmen*/
+    transform: translateY(-1px);
+    /*flytter elementet 1 pixel op ad vertikalt i forhold til dens absolute placering på skærmen*/
 }
-button:hover {
-    box-shadow: 0 0 8px var(--lyseblaa);
-}
-.title { /*.title fordi at definere at den kun styler elementer der har class="titel"*/
+
+.title {
+    /*.title fordi at definere at den kun styler elementer der har class="titel"*/
     font-weight: 70;
-    font-family: 'lato', sans-serif;    font-size: 2.5rem;
-    color: var(--knækket_hvid);
+    font-family: 'lato', sans-serif;
+    font-size: 2.5rem;
+    color: var(--knaekket-hvid);
     letter-spacing: 2px;
 }
+
+/* Knappe funktioner til start-lydløs-stop */
 .knapper {
-    position:fixed;
-    top: 86%;
+    position: fixed;
+    top: 92%;
     left: 1%;
     z-index: 10;
     display: flex;
     gap: 8px;
-    margin-top: -5px; /* justér tallet */
+    margin-top: -4px;
+    /* justér tallet */
 }
+
 /*Oprettelse af popup-vindue/dialogbuks med attributter: Sparring med Copilot og https://www.w3schools.com/jsref/event_onclick.asp*/
 .overlay {
     display: none;
@@ -147,55 +141,132 @@ button:hover {
     align-items: center;
     z-index: 2;
 }
+
+/* Fiskekort overlay attributter */
 .popup {
-    font-family: 'lato', sans-serif;
-    color: var(--sort_mat);
+    font-family: 'commissioner', sans-serif;
+    color: var(--knaekket-sort);
     font-size: 1rem;
-    background-color: var(--knækket_hvid);
-    width: 400px;
-    padding: 20px;
-    border: 10px solid var(--daempet_blaa_groen);    z-index: 2;
-    border-radius: 100px;
+    background-color: var(--knaekket-hvid);
+    width: 416px;
+    min-height: 700px;
+    padding: 16px;
+    border: 8px solid var(--daempet-cyan);
+    z-index: 2;
+    /* betyder at elementet vises over andre elementer */
+    border-radius: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Hej! jeg hedder... */
+.popup h1 {
+    font-family: 'koulen', sans-serif;
+    font-weight: 500;
+    letter-spacing: 8%;
+    font-size: 1.25rem;
+    margin-bottom: -16px;
+    text-align: center;
+    text-decoration: underline
+}
+
+/* "Vidste de at..." */
+.popup h2 {
+    font-family: 'commissioner', sans-serif;
+    letter-spacing: 8%;
+    font-size: 1rem;
+    font-weight: 200;
+    margin-bottom: 24px;
     text-align: center;
 }
-.fisk_antias,
-.fisk_fie,
-.fisk_frode,
-.fisk_kara,
-.fisk_kirurg,
-.fisk_raevefjaes {
+
+.fiskebillede {
+    width: 240px;
+    height: auto;
+    margin-bottom: -16px;
+    border-radius: 8px;
+    background-color: var(--pastel-cyan);
+}
+
+.popup p,
+.popup li {
+    font-family: 'commissioner', sans-serif;
+    text-align: left;
+    padding: 8px 8px;
+    border: 1px solid var(--graabrun);
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+.gul-kirurg-fisk-01,
+.antias-fisk-02,
+.palet-kirurg-fisk-03,
+.pincetfisk-fisk-04,
+.chromis-fisk-05 {
     position: absolute;
     z-index: 1;
 }
+
 .infoBoks {
     display: none;
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background-color: var(--knækket_hvid);
-    padding: 20px;
+    background-color: var(--knaekket-hvid);
+    padding: 16px;
     width: 300px;
-    border-radius: 10px;
+    border-radius: 8px;
     z-index: 3;
 }
+
 #luk {
     cursor: pointer;
-    float: right;  
+    /* betyder at elementet er klikbart "to point"*/
+    float: right;
 }
+
 #akvarium {
     position: relative;
+    /* betyder at elementet er positioneret i forhold til sin parent */
     overflow: hidden;
     width: 100%;
     height: 100%;
 }
+
+.kort-01 {
+    width: 400px;
+    height: auto;
+    margin-top: -16px;
+    border-radius: 8px;
+    background-color: var(--knaekket-hvid);
+    padding: 8px;
+    margin-top: -8px;
+    /* betyder at afstanden mellem elementer */
+}
+
 #closeBtn {
-    position: block;
-    margin: 10px auto 0;
-    color: var(--mat_sort);
+    display: block;
+    width: 100%;
+    margin: 8px auto 0;
+    color: var(--knaekket-hvid);
+    font-weight: bold;
     font-size: 2rem;
-    border: 2px solid var(--daempet_blaa_groen);
-    border-radius: 10px;
-    background-color: var(--daempet_gul);
+    border-radius: 8px;
+    border: none;
+    background-color: var(--moerk-sennepsgul);
+    text-transform: uppercase;
     cursor: pointer;
+    margin-top: auto;
+}
+
+#baggrund {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
 }
