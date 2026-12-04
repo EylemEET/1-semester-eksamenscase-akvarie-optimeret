@@ -12,7 +12,6 @@ const startBtn = document.getElementById("startBtn");
 const muteBtn = document.getElementById("muteBtn");
 const stopBtn = document.getElementById("stopBtn");
 startBtn.addEventListener("click", () => {
-    console.log("start klikket");
     audio.play();
 });
 // status på lyden
