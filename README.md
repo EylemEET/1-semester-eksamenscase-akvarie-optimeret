@@ -4,7 +4,7 @@
 
 # Nuværende kodeløsning
 
-1. Semester eksamenscase - Akvariecase Storcenter Nord
+1-semester-eksamenscase-akvariecase-storcenter-nord
 
 Afleveringsfrist: 9. december 2026 kl. 11:59
 Uploades til WiseFLOW
