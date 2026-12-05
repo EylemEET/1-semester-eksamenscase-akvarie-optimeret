@@ -13,10 +13,10 @@ const chromisAttributter = `
 <img src="billeder/fisk/05-chromis.svg" alt="Chromis" class="fiskebillede">
 <h1>Hej! Jeg hedder Chromis</h1>
 <h2>Vidste du at...</h2>
-<p>Jeg kan blive op til 18 cm lang</p>
-<p>Jeg har mange flotte farver og mønstre</p> 
-<p>Jeg elsker at spise små dyr og krebsdyr</p>
-<p>Jeg bor nær Ryukyu-øerne og Australien</p>
+<p>Jeg kan blive op til 8 cm lang</p>
+<p>Jeg glitrer i flotte blågrønne farver</p> 
+<p>Jeg elsker at spise små krebsdyr</p>
+<p>Jeg bor nær Australien, Japan og Det Røde Hav</p>
 <img src="billeder/kort/kort-05-chromis.svg" alt="Chromis" class="kort-01">
     `;
 chromis.addEventListener("click", () => {

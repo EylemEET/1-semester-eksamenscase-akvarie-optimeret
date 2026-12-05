@@ -15,7 +15,7 @@ const paletKirurgAttributter = `
 <h2>Vidste du at...</h2>
 <p>Jeg kan blive op til 31 cm lang</p>
 <p>Jeg har en flot kongeblå farve</p> 
-<p>Jeg spiser små alger og små krebsdyr</p>
+<p>Jeg elsker at spise små alger og små krebsdyr</p>
 <p>Jeg bor ved koralrev i Stillehavet og Det Indiske Ocean</p>
 <img src="billeder/kort/kort-03-palet-kirurg.svg" alt="Paletkirurg" class="kort-01">
     `;
